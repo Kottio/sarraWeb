@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarra | Eventos Culturales · Comunicación · Artista Escénica</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">Sarra</a>
+
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+        </button>
+
+        <ul class="nav-menu">
+          <li><a href="#propuestas" class="nav-link">Propuestas</a></li>
+          <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+          <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+          <li>
+            <a href="#contacto" class="nav-link nav-link--cta">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <!-- Put this large -->
+            <span class="hero-title-line">SARRA</span>
+          </h1>
+          <h3 class="hero-title">
+            <!-- This need to be large and clear but sliglty smaller -->
+            <span class="hero-title-line">Eventos culturales</span>
+            <span class="hero-title-divider">·</span>
+            <span class="hero-title-line">Comunicación</span>
+            <span class="hero-title-divider">·</span>
+            <span class="hero-title-line">Artista escénica</span>
+          </h3>
+
+          <p class="hero-text">
+            Acompaño la transformación de una visión en un evento cultural
+            concreto, aportando estructura, claridad organizativa y una
+            comunicación cuidada, con una mirada artística transversal.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contacto" class="btn btn-primary">Contacto</a>
+            <a href="#proyectos" class="btn btn-secondary">Ver proyectos</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="hero-image-frame">
+            <!-- Replace src with your actual image -->
+            <img
+              src="images/sarra-portrait.png"
+              alt="Sarra - Retrato profesional"
+              class="hero-portrait"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted">
+      <div class="trusted-container">
+        <h3 class="trusted-title">Confiado por</h3>
+        <div class="trusted-logos">
+          <div class="trusted-track">
+            <img
+              src="images/LOGOS/ep8603ff33-epfl-logo-file-logo-epfl-svg-wikimedia-commons.png"
+              alt="EPFL"
+            />
+            <img src="images/LOGOS/Logo_HEC_Lausanne.png" alt="HEC Lausanne" />
+            <img
+              src="images/LOGOS/venturelab_Logo_2024_1068x558.png"
+              alt="Venturelab"
+            />
+            <img src="images/LOGOS/Innosuisse-1200x936.png" alt="Innosuisse" />
+            <img
+              src="images/LOGOS/cropped-Unilive2023LogoRond.jpg"
+              alt="Unilive"
+            />
+            <img
+              src="images/LOGOS/cf89afc8-95c1-4fdd-837e-4d4cf5279fe3_kenjo-horizontal-black.avif"
+              alt="Kenjo"
+            />
+            <img
+              src="images/LOGOS/Logotipo Tejido Conectivo NEGRO.avif"
+              alt="Tejido Conectivo"
+            />
+            <img src="images/LOGOS/ALS_Logo_rond-noir.png" alt="ALS" />
+            <img src="images/LOGOS/LOGO-ADJAE.png" alt="ADJAE" />
+            <img src="images/LOGOS/SNX+logo_POS_digital.png" alt="SNX" />
+            <img src="images/LOGOS/logo_inssinc_@2.png" alt="Inssinc" />
+            <img src="images/LOGOS/SELCO-logo-300x300.png" alt="SELCO" />
+            <img src="images/LOGOS/logo.png" alt="Partner" />
+            <!-- Duplicate for seamless loop -->
+            <img
+              src="images/LOGOS/ep8603ff33-epfl-logo-file-logo-epfl-svg-wikimedia-commons.png"
+              alt="EPFL"
+            />
+            <img src="images/LOGOS/Logo_HEC_Lausanne.png" alt="HEC Lausanne" />
+            <img
+              src="images/LOGOS/venturelab_Logo_2024_1068x558.png"
+              alt="Venturelab"
+            />
+            <img src="images/LOGOS/Innosuisse-1200x936.png" alt="Innosuisse" />
+            <img
+              src="images/LOGOS/cropped-Unilive2023LogoRond.jpg"
+              alt="Unilive"
+            />
+            <img
+              src="images/LOGOS/cf89afc8-95c1-4fdd-837e-4d4cf5279fe3_kenjo-horizontal-black.avif"
+              alt="Kenjo"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="propuestas" class="services">
+      <div class="services-container">
+        <header class="section-header">
+          <span class="section-eyebrow">Servicios</span>
+          <h2 class="section-title">Mis propuestas</h2>
+          <!-- <p class="section-intro">
+            Cada proyecto es único. Ofrezco un acompañamiento adaptado a tus necesidades,
+            combinando organización, comunicación y sensibilidad artística.
+          </p> -->
+        </header>
+
+        <!-- Service 1: Creación y gestión de eventos -->
+        <div class="service-block-wrapper">
+          <div class="service-block">
+            <div class="service-content">
+              <h3 class="service-title" style="color: #2c2d27">
+                Creación y gestión de eventos
+              </h3>
+              <p class="service-intro" style="color: #2c2d27">
+                Gestiono eventos culturales desde la idea hasta su realización
+              </p>
+              <ul class="service-list" style="color: #2c2d27">
+                <li style="color: #2c2d27">
+                  <strong>Programación</strong> y organización de eventos
+                </li>
+                <li style="color: #2c2d27">
+                  <strong>Búsqueda</strong> y coordinación de artistas y
+                  ponentes
+                </li>
+                <li style="color: #2c2d27">
+                  <strong>Gestión</strong> de recursos económicos, espacios y
+                  proveedores
+                </li>
+                <li style="color: #2c2d27">
+                  <strong>Comunicación:</strong> contenidos, carteles y campañas
+                  de email
+                </li>
+              </ul>
+            </div>
+            <div class="service-image">
+              <img
+                src="images/projects/venturelab-1.png"
+                alt="Gestión de eventos culturales"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2: Comunicación y contenidos -->
+        <div class="service-block-wrapper">
+          <div class="service-block service-block--reverse">
+            <div class="service-content">
+              <h3 class="service-title">Comunicación y contenidos</h3>
+              <p class="service-intro">
+                Refuerzo la visibilidad y coherencia de espacios y eventos a
+                través de una comunicación clara y cuidada
+              </p>
+              <ul class="service-list">
+                <li><strong>Identidad visual</strong> y branding</li>
+                <li><strong>Creación</strong> de contenidos</li>
+                <li><strong>Producción</strong> y edición de vídeo</li>
+                <li><strong>Diseño</strong> de material de merchandising</li>
+              </ul>
+            </div>
+            <div class="service-image">
+              <!-- For this image can you brin g it up inside?? less centered more showing th ebottom of th eimage -->
+              <img
+                src="images/projects/tejido-2.png"
+                alt="Comunicación y contenidos"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: Programación y coordinación -->
+        <div class="service-block-wrapper">
+          <div class="service-block">
+            <div class="service-content">
+              <h3 class="service-title">
+                Programación y coordinación de proyectos escénicos
+              </h3>
+              <p class="service-intro">
+                Trabajo como puente entre artistas, espacios y equipos técnicos,
+                cuidando tanto las necesidades creativas como las condiciones de
+                producción y programación
+              </p>
+              <ul class="service-list">
+                <li>
+                  <strong>Selección</strong> y programación de artes escénicas
+                  adaptadas al espacio y al público
+                </li>
+                <li>
+                  <strong>Acompañamiento</strong> de artistas y comprensión de
+                  sus necesidades
+                </li>
+                <li>
+                  <strong>Mediación</strong> entre creación, espacio y técnica
+                </li>
+                <li>
+                  <strong>Adaptación</strong> de propuestas a distintos
+                  contextos escénicos
+                </li>
+              </ul>
+            </div>
+            <div class="service-image">
+              <img
+                src="images/projects/unilive-2.png"
+                alt="Proyectos escénicos"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="projects">
+      <div class="projects-container">
+        <header class="section-header">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 class="section-title">Mis proyectos</h2>
+        </header>
+
+        <div class="projects-slider">
+          <button
+            class="projects-nav projects-nav--prev"
+            aria-label="Proyecto anterior"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+
+          <div class="projects-track">
+            <!-- Project 1: Festival Unilive -->
+            <article class="project-slide active" data-project="0">
+              <div class="project-images">
+                <div class="project-images-track">
+                  <img
+                    src="images/projects/unilive-1.png"
+                    alt="Festival Unilive 1"
+                  />
+                  <img
+                    src="images/projects/unilive-2.png"
+                    alt="Festival Unilive 2"
+                  />
+                  <img
+                    src="images/projects/unilive-3.jpg"
+                    alt="Festival Unilive 3"
+                  />
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-location">Unilive, Lausana (Suiza)</span>
+                <h3 class="project-title">
+                  Gestión logística del Festival Unilive
+                </h3>
+                <div class="project-details">
+                  <div class="project-detail">
+                    <h4>Contribución</h4>
+                    <p>
+                      Gestión del material del festival (escenarios,
+                      infraestructuras, barreras y equipamiento), relación con
+                      proveedores, elaboración del plano del evento y
+                      coordinación operativa entre los distintos equipos durante
+                      el montaje y el desarrollo del festival.
+                    </p>
+                  </div>
+                  <div class="project-detail">
+                    <h4>Impacto</h4>
+                    <p>
+                      Logística de un festival de música de
+                      <strong>10.000 asistentes</strong>, garantizando la
+                      viabilidad del espacio, la seguridad y la coordinación
+                      fluida entre equipos.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Tejido Conectivo -->
+            <article class="project-slide" data-project="1">
+              <div class="project-images">
+                <div class="project-images-track">
+                  <img
+                    src="images/projects/tejido-1.png"
+                    alt="Tejido Conectivo Escena 1"
+                  />
+                  <img
+                    src="images/projects/tejido-2.png"
+                    alt="Tejido Conectivo Escena 2"
+                  />
+                  <img
+                    src="images/projects/tejido-3.png"
+                    alt="Tejido Conectivo Escena 3"
+                  />
+                  <img
+                    src="images/projects/tejido-4.png"
+                    alt="Tejido Conectivo Escena 4"
+                  />
+                  <img
+                    src="images/projects/tejido-5.png"
+                    alt="Tejido Conectivo Escena 5"
+                  />
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-location"
+                  >Tejido Conectivo Escena, Madrid</span
+                >
+                <h3 class="project-title">Creación y coordinación escénica</h3>
+                <div class="project-details">
+                  <div class="project-detail">
+                    <h4>Contribución</h4>
+                    <p>
+                      Acompañamiento de creaciones escénicas desde su concepción
+                      hasta su presentación pública: organización de ensayos,
+                      coordinación de intérpretes, dirección técnica (luz y
+                      sonido) y acompañamiento artístico durante las
+                      presentaciones y filages.
+                    </p>
+                  </div>
+                  <div class="project-detail">
+                    <h4>Espacios y contextos</h4>
+                    <p>
+                      Teatro Nave 73, Centro Cultural Paco Rabal, Teatro López
+                      de Ayala, Festival Pés no Chão, museos y bibliotecas, Casa
+                      Arabe
+                    </p>
+                  </div>
+                  <div class="project-detail">
+                    <h4>Impacto</h4>
+                    <p>
+                      Presentación de <strong>15 piezas escénicas</strong> en
+                      contextos diversos, asegurando coherencia artística y
+                      adaptación técnica a cada espacio.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Venturelab -->
+            <article class="project-slide" data-project="2">
+              <div class="project-images">
+                <div class="project-images-track">
+                  <img
+                    src="images/projects/venturelab-1.png"
+                    alt="Venturelab 1"
+                  />
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-location"
+                  >Venturelab, Lausana (Suiza)</span
+                >
+                <h3 class="project-title">Programación y diseño de talleres</h3>
+                <div class="project-details">
+                  <div class="project-detail">
+                    <h4>Contribución</h4>
+                    <p>
+                      Programación de talleres, selección de ponentes, búsqueda
+                      activa y acompañamiento de participantes, creación de
+                      material de promoción (pósters y contenidos para redes
+                      sociales), campañas de emailing, presentación y cierre de
+                      las sesiones, así como la organización de momentos de
+                      encuentro y aperitivos en colaboración con espacios y
+                      proveedores.
+                    </p>
+                  </div>
+                  <div class="project-detail">
+                    <h4>Impacto</h4>
+                    <p>
+                      Desarrollo de más de <strong>55 talleres anuales</strong>,
+                      creando espacios de intercambio y encuentro entre
+                      participantes, ponentes e invitados.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Kenjo -->
+            <article class="project-slide" data-project="3">
+              <div class="project-images">
+                <div class="project-images-track">
+                  <img src="images/projects/kenjo-1.webp" alt="Kenjo 1" />
+                  <img src="images/projects/kenjo-2.webp" alt="Kenjo 2" />
+                  <img src="images/projects/kenjo-3.webp" alt="Kenjo 3" />
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-location">Kenjo, Berlín</span>
+                <h3 class="project-title">
+                  Cultura de equipo y comunicación interna
+                </h3>
+                <div class="project-details">
+                  <div class="project-detail">
+                    <h4>Contribución</h4>
+                    <p>
+                      Diseño y organización de eventos internos de bienestar,
+                      creación de contenidos centrados en las personas,
+                      desarrollo de merchandising y apoyo a iniciativas de
+                      cultura interna.
+                    </p>
+                  </div>
+                  <div class="project-detail">
+                    <h4>Impacto</h4>
+                    <p>
+                      Creación de experiencias y contenidos que reforzaron la
+                      <strong>cohesión y el sentimiento de pertenencia</strong>
+                      del equipo.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5: Visium -->
+            <article class="project-slide" data-project="4">
+              <div class="project-images">
+                <div class="project-images-track">
+                  <img src="images/projects/visium-1.jpeg" alt="Visium 1" />
+                  <img src="images/projects/visium-2.jpg" alt="Visium 2" />
+                  <img src="images/projects/visium-3.jpg" alt="Visium 3" />
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-location">Visium, Lausanne (Suiza)</span>
+                <h3 class="project-title">Desarrollo de identidad visual</h3>
+                <div class="project-details">
+                  <div class="project-detail">
+                    <h4>Contribución</h4>
+                    <p>
+                      Co-liderazgo de un proyecto de desarrollo de identidad
+                      visual en colaboración con artistas visuales para creación
+                      de: logo, sitio web, contenidos visuales, fotografía y
+                      vídeo.
+                    </p>
+                  </div>
+                  <div class="project-detail">
+                    <h4>Impacto</h4>
+                    <p>
+                      Construcción de una
+                      <strong>identidad visual clara y sensible</strong>,
+                      alineada con los valores y la narrativa de la estructura.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button
+            class="projects-nav projects-nav--next"
+            aria-label="Proyecto siguiente"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Desktop dots -->
+        <div class="projects-dots projects-dots--desktop">
+          <button
+            class="project-dot active"
+            data-index="0"
+            aria-label="Proyecto 1"
+          ></button>
+          <button
+            class="project-dot"
+            data-index="1"
+            aria-label="Proyecto 2"
+          ></button>
+          <button
+            class="project-dot"
+            data-index="2"
+            aria-label="Proyecto 3"
+          ></button>
+          <button
+            class="project-dot"
+            data-index="3"
+            aria-label="Proyecto 4"
+          ></button>
+          <button
+            class="project-dot"
+            data-index="4"
+            aria-label="Proyecto 5"
+          ></button>
+        </div>
+
+        <!-- Mobile navigation -->
+        <div class="projects-mobile-nav">
+          <button
+            class="projects-nav projects-nav--prev-mobile"
+            aria-label="Proyecto anterior"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+          <div class="projects-dots projects-dots--mobile">
+            <button
+              class="project-dot active"
+              data-index="0"
+              aria-label="Proyecto 1"
+            ></button>
+            <button
+              class="project-dot"
+              data-index="1"
+              aria-label="Proyecto 2"
+            ></button>
+            <button
+              class="project-dot"
+              data-index="2"
+              aria-label="Proyecto 3"
+            ></button>
+            <button
+              class="project-dot"
+              data-index="3"
+              aria-label="Proyecto 4"
+            ></button>
+            <button
+              class="project-dot"
+              data-index="4"
+              aria-label="Proyecto 5"
+            ></button>
+          </div>
+          <button
+            class="projects-nav projects-nav--next-mobile"
+            aria-label="Proyecto siguiente"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-mi" class="about">
+      <div class="about-container">
+        <header class="section-header">
+          <span class="section-eyebrow">Perfil</span>
+          <h2 class="section-title">Sobre mí</h2>
+        </header>
+
+        <div class="about-content">
+          <!-- Visual Diagram -->
+          <div class="about-diagram">
+            <div class="diagram-circles">
+              <div class="diagram-circle diagram-circle--creative">
+                <span class="diagram-label">Creación<br />artística</span>
+              </div>
+              <div class="diagram-circle diagram-circle--organizational">
+                <span class="diagram-label"
+                  >Organización<br />de proyectos</span
+                >
+              </div>
+              <div class="diagram-intersection">
+                <span class="diagram-label-center">Me</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Text Content -->
+          <div class="about-text">
+            <p class="about-intro">
+              Mi recorrido se sitúa en el cruce entre dos mundos: la creación
+              artística y la organización de proyectos.
+            </p>
+            <p>
+              Como <strong>artista escénica</strong>, conozco de primera mano
+              los procesos creativos, sus tiempos, sus fragilidades y sus
+              necesidades.
+            </p>
+            <p>
+              Como
+              <strong>coordinadora de eventos y proyectos culturales</strong>,
+              aporto estructura, claridad y una visión global que permite que
+              las ideas se conviertan en experiencias reales.
+            </p>
+            <p class="about-conclusion">
+              Este doble enfoque me permite moverme con naturalidad entre
+              artistas, equipos técnicos y espacios culturales, y actuar como un
+              punto de conexión fiable entre lo creativo y lo organizativo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="testimonials-container">
+        <header class="section-header">
+          <span class="section-eyebrow">Testimonios</span>
+          <h2 class="section-title">Lo que dicen</h2>
+        </header>
+
+        <div class="testimonials-slider">
+          <button
+            class="testimonials-nav testimonials-nav--prev"
+            aria-label="Testimonio anterior"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+
+          <div class="testimonials-track">
+            <!-- Testimonial 1 -->
+            <article class="testimonial-slide active" data-testimonial="0">
+              <blockquote class="testimonial-quote">
+                « Sarra clearly stood and over-achieved many expectations thanks
+                to her resourcefulness, autonomy, engagement, creativity, and
+                out-of-the-box thinking »
+              </blockquote>
+              <div class="testimonial-author">
+                <span class="testimonial-name">Fady Sader</span>
+                <span class="testimonial-role"
+                  >Asociado de los fundadores en MegaMetrics</span
+                >
+              </div>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article class="testimonial-slide" data-testimonial="1">
+              <blockquote class="testimonial-quote">
+                « Sarra brought a positive contribution to Kenjo. She managed to
+                bring value and make difference, and I know I can count on her
+                for different polyvalent responsibilities. »
+              </blockquote>
+              <div class="testimonial-author">
+                <span class="testimonial-name">Francesco Enrico Carbone</span>
+                <span class="testimonial-role"
+                  >Coach y fundador de carbone.coach</span
+                >
+              </div>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article class="testimonial-slide" data-testimonial="2">
+              <blockquote class="testimonial-quote">
+                « Sa passion pour l'innovation artistique et son engagement
+                envers l'expérimentation créative sont en parfaite adéquation
+                avec notre vision artistique chez ADJAE. »
+              </blockquote>
+              <div class="testimonial-author">
+                <span class="testimonial-name">Laura Beaubrun</span>
+                <span class="testimonial-role">Fundadora de ADJAE</span>
+              </div>
+            </article>
+
+            <!-- Testimonial 4 -->
+            <article class="testimonial-slide" data-testimonial="3">
+              <blockquote class="testimonial-quote">
+                « Sarra demonstrated much skill in understanding complex
+                managerial problems of a high-tech modern environment. In
+                addition, she has very amenable character, is confident in her
+                abilities, and eager to learn; all this attests to her intellect
+                and conscientiousness, which are qualities that will translate
+                into motivated behavior in any business or organizational
+                setting. »
+              </blockquote>
+              <div class="testimonial-author">
+                <span class="testimonial-name">John Antonakis</span>
+                <span class="testimonial-role"
+                  >Profesor de Comportamiento Organizacional</span
+                >
+              </div>
+            </article>
+          </div>
+
+          <button
+            class="testimonials-nav testimonials-nav--next"
+            aria-label="Testimonio siguiente"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="testimonials-dots">
+          <button
+            class="testimonial-dot active"
+            data-index="0"
+            aria-label="Testimonio 1"
+          ></button>
+          <button
+            class="testimonial-dot"
+            data-index="1"
+            aria-label="Testimonio 2"
+          ></button>
+          <button
+            class="testimonial-dot"
+            data-index="2"
+            aria-label="Testimonio 3"
+          ></button>
+          <button
+            class="testimonial-dot"
+            data-index="3"
+            aria-label="Testimonio 4"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+      <div class="contact-background">
+        <video autoplay muted loop playsinline>
+          <source src="images/contact-animation.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="contact-container">
+        <div class="contact-content">
+          <h2 class="contact-title">Colaboremos</h2>
+          <p class="contact-text">
+            Cada proyecto empieza con una conversación.<br />
+            Cuéntame tu idea, tu proyecto o tu intuición.
+          </p>
+          <a href="mailto:hello@sarra.com" class="btn btn-contact">Hablemos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <a href="#" class="footer-logo">Sarra</a>
+          <nav class="footer-nav">
+            <a href="#propuestas">Propuestas</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+          <div class="footer-social">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 Sarra. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
